@@ -1,1 +1,1 @@
-# finance-sim-demo1
+# finance-sim-platform
